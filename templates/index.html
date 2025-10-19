@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Quality Predictor 🍷</title>
+
+    <style>
+        /* Reset and base styles */
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4a148c, #880e4f);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px 50px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #6a1b9a;
+            font-weight: 700;
+        }
+
+        form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        label {
+            flex: 1 1 100%;
+            font-weight: 600;
+            color: #444;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 10px 12px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+
+        input[type="number"]:focus {
+            border-color: #7b1fa2;
+            box-shadow: 0 0 6px rgba(123, 31, 162, 0.4);
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            background: #7b1fa2;
+            color: #fff;
+            font-size: 16px;
+            padding: 12px 0;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease-in-out, transform 0.1s;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #9c27b0;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 15px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Wine Quality Predictor 🍇</h1>
+
+        <form action="/predict" method="post">
+            <label>Alcohol</label>
+            <input type="number" name="alcohol" step="any" required>
+
+            <label>Malic Acid</label>
+            <input type="number" name="malic_acid" step="any" required>
+
+            <label>Ash</label>
+            <input type="number" name="ash" step="any" required>
+
+            <label>Alcalinity of Ash</label>
+            <input type="number" name="alcalinity_of_ash" step="any" required>
+
+            <label>Magnesium</label>
+            <input type="number" name="magnesium" step="any" required>
+
+            <label>Total Phenols</label>
+            <input type="number" name="total_phenols" step="any" required>
+
+            <label>Flavanoids</label>
+            <input type="number" name="flavanoids" step="any" required>
+
+            <label>Nonflavanoid Phenols</label>
+            <input type="number" name="nonflavanoid_phenols" step="any" required>
+
+            <label>Proanthocyanins</label>
+            <input type="number" name="proanthocyanins" step="any" required>
+
+            <label>Color Intensity</label>
+            <input type="number" name="color_intensity" step="any" required>
+
+            <label>Hue</label>
+            <input type="number" name="hue" step="any" required>
+
+            <label>OD280/OD315 of Diluted Wines</label>
+            <input type="number" name="od280od315_of_diluted_wines" step="any" required>
+
+            <label>Proline</label>
+            <input type="number" name="proline" step="any" required>
+
+            <button type="submit">Predict Quality</button>
+        </form>
+
+        <footer>
+            &copy; 2025 Wine Predictor | Built with ❤️ and Flask
+        </footer>
+    </div>
+</body>
+</html>
